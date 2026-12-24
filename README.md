@@ -25,16 +25,16 @@ A voice agent that operates a CRM through browser automation.
 
 **Stack:** Python, Gemini Live, FastAPI, Playwright, WebSockets, Docker
 
-### [LLM Conversation Pipeline](https://github.com/mykhailo-portfolio/Linear-AI-Chat-Pipeline)
+### [convo-blocks: Topic-Aware Memory for LLM Chats](https://github.com/mykhailo-portfolio/convo-blocks)
 
-A modular pipeline for managing long-running AI conversations.
+A Python library that sends the model only the context of the current topic instead of the whole chat history.
 
-- Topic detection and context switching
-- Structured conversation summarisation
-- Model routing and context isolation
-- Provider-independent architecture
+- About half the cost of full history in 60-turn conversations
+- 78 of 80 recall questions answered correctly in a synthetic benchmark
+- Two interchangeable topic judges: any LLM or Gemini Decision
+- No third-party dependencies; works with Gemini and OpenAI-compatible APIs
 
-**Stack:** Python, asyncio, LLM APIs
+**Stack:** Python, asyncio, Gemini API, OpenAI-compatible APIs
 
 ## Technical Skills
 
